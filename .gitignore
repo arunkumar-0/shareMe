@@ -33,3 +33,6 @@ build/
 .vscode/
 /.apt_generated_tests/
 /PostmanCollection/
+
+# Ignore AWS secrets
+application.yml
