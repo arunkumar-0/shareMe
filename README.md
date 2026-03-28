@@ -1,4 +1,4 @@
-haring App — Secure, Fast & Cloud-Native
+ShareMe — Secure, Fast & Cloud-Native
 
 A modern **File Sharing Application** built with **Java Spring Boot**, **ReactJS**, and **AWS Cloud Services**.  
 This project demonstrates how to design and deploy a secure, scalable, and production-ready **document sharing platform** — similar to Dropbox or Google Drive — with a focus on **security, cloud integration, and developer learning**.
